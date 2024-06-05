@@ -57,4 +57,3 @@
 
 ### Turn String Into Cobwebs
 ![Turn String Into Cobwebs](https://github.com/Vlkos77/QOL-Recipes/assets/81807983/240f50a3-34e3-481e-9de0-477bd985a43c)
-8b94-93b333b77512)
