@@ -5,7 +5,7 @@
 ![Alternative Minecarts](https://github.com/Vlkos77/QOL-Recipes/assets/81807983/a227554c-a075-476a-9aee-105eb5c5038b)
 
 ### Easier Brown Dye Recipe
-![Easier Brown Dye](https://github.com/Vlkos77/QOL-Recipes/assets/81807983/a64472f7-7731-43de-
+![Easier Brown Dye](https://github.com/Vlkos77/QOL-Recipes/assets/81807983/3b169c8e-2570-438e-98a7-17927b030b33)
 
 ### Faster Bowl Crafts
 ![Faster Bowls](https://github.com/Vlkos77/QOL-Recipes/assets/81807983/8932c1b1-f977-44cf-97c4-f85fe34f2e26)
