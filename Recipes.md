@@ -55,6 +55,6 @@
 ### Turn Rotten Flesh Into Leather
 ![Turn Rotten Flesh Into Leather](https://github.com/Vlkos77/QOL-Recipes/assets/81807983/65c28ad2-80ca-40ed-9ad4-d7399d560fb1)
 
-#Turn String Into Cobwebs
+### Turn String Into Cobwebs
 ![Turn String Into Cobwebs](https://github.com/Vlkos77/QOL-Recipes/assets/81807983/240f50a3-34e3-481e-9de0-477bd985a43c)
 8b94-93b333b77512)
